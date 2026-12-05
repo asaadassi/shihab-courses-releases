@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.50",
-    "version":  "0.4.50",
-    "versionCode":  450060,
+    "tag":  "shihablms-edupark-0.4.51",
+    "version":  "0.4.51",
+    "versionCode":  451061,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-edupark-0.4.50.apk",
-                "size":  2380514,
-                "sha256":  "d3b4a08cccb72ed960668e468b5a7c629f0cbf7f1c53d0c314d09ac2d7d4b72c",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.50/ShihabLms-edupark-0.4.50.apk"
+                "name":  "ShihabLms-edupark-0.4.51.apk",
+                "size":  3004802,
+                "sha256":  "a634a5110762243f4f93921c8b52ec6bf6e6af39aaa4ab142db0b8954d27ee51",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.51/ShihabLms-edupark-0.4.51.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-11-20T15:11:33Z",
-    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n## إصلاحات\n\n- بعد إعادة تثبيت التطبيق كان تنزيل الدرس يقول «اكتمل التنزيل» دون أن ينزل شيء؛ صار الدرس ينزل فعلاً.\n\n\u003c!-- source-commit: c6ffe214bdc4a279f64d38108af65aadfa87defc-dirty --\u003e\n"
+    "builtAt":  "2026-12-05T18:39:13Z",
+    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n## جديد\n\n- زر «اسأل الأستاذ» في مشغّل الفيديو: اكتب سؤالك عن الدرس واللحظة التي وصلت إليها، وتصلك الإجابة بإشعار.\n- صفحة «أسئلتي» لمتابعة أسئلتك وإجابات الأستاذ.\n- شاشة بداية جديدة.\n- أصوات عند إنهاء درس أو اختبار أو كورس، ويمكن إيقافها من الإعدادات.\n\n\u003c!-- source-commit: a2f5f0bc08229cbc92c71d5ac15ce735f93761f1-dirty --\u003e\n"
 }
