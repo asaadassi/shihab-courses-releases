@@ -14,5 +14,5 @@
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
     "builtAt":  "2026-12-07T19:50:01Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nإصلاح تنزيل خلفيات قصة الدعم: التحميل من R2 أولاً ثم وسيط الخادم احتياطاً، ليعمل بلا VPN.\n\n\u003c!-- source-commit: 323daaad526ac94ff7a8d9b49048c658b9584e2e-dirty --\u003e\n"
+    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n"
 }
