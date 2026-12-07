@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.52",
-    "version":  "0.4.52",
-    "versionCode":  452062,
+    "tag":  "shihablms-edupark-0.4.53",
+    "version":  "0.4.53",
+    "versionCode":  453064,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-edupark-0.4.52.apk",
-                "size":  3006998,
-                "sha256":  "71a7ad44bc524da4ce73e04f6d6a9c1d073b2f55a7d1d1c506724cf1d6336dce",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.52/ShihabLms-edupark-0.4.52.apk"
+                "name":  "ShihabLms-edupark-0.4.53.apk",
+                "size":  3016062,
+                "sha256":  "28ac2bcfd1c40e2d5ac0d6e25295e1845da241719cb6c9733e2f5b67dd7473fd",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.53/ShihabLms-edupark-0.4.53.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-12-07T11:04:37Z",
-    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n## الجديد\n- إعدادات المعهد للمالك (الترخيص والتواصل والنسخ وتثبيت تطبيق الطالب والبرنامج)، وأقسام المطوّر وحده.\n- قائمة أيقونة البرنامج بعمودين عند كثرة الأوامر.\n- ميزات الترخيص القابلة للإيقاف من لوحة المطوّر، وأسئلة الطلاب وتحسينات التشغيل والواجهة.\n\n## ملاحظات مهمة\n- تحديث إجباري: ثبّته الآن لمتابعة استعمال البرنامج.\n\n\u003c!-- source-commit: e31e6d28f36a4ef7b1d9d0b5b945ac810ea750a9 --\u003e\n"
+    "builtAt":  "2026-12-07T15:16:25Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\n## الجديد\n- روابط وQR لكل درس (EDU Park): تصدير من محرر الكورس، وفتح الدرس مباشرة من الرابط المطبوع في تطبيق الطالب.\n- تحديثات أندرويد الاختيارية تظهر بزر «لاحقاً» حين يُعلَّم الإصدار غير إلزامي.\n\n## ملاحظات\n- تحديث اختياري: يمكنك تأجيله.\n\n\u003c!-- source-commit: 9baf6d2ea854e28a8a29f43a7edb690bc981c274-dirty --\u003e\n"
 }
