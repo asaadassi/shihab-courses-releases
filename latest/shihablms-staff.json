@@ -1,17 +1,17 @@
 {
     "format":  1,
     "applicationId":  "com.shihabapp.shihablms.staff",
-    "tag":  "shihablms-staff-0.1.33",
-    "version":  "0.1.33",
-    "versionCode":  133034,
+    "tag":  "shihablms-staff-0.1.34",
+    "version":  "0.1.34",
+    "versionCode":  134035,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-staff-0.1.33.apk",
-                "size":  2360559,
-                "sha256":  "9885babd38707bdcd9168b13ee5b18c75c581d7a0c3a184bcc0f29fd3330c801",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-staff-0.1.33/ShihabLms-staff-0.1.33.apk"
+                "name":  "ShihabLms-staff-0.1.34.apk",
+                "size":  2360563,
+                "sha256":  "25e246e1dd8d82495b6898578912fb03e3d41f1e7f558a7b00c400589a6bfc65",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-staff-0.1.34/ShihabLms-staff-0.1.34.apk"
             },
     "signingCertSha256":  "d5c256eb49ead5b28abe8da52475d56dd3a910f38077342b9ab2505d57906b5e",
-    "builtAt":  "2026-12-05T18:42:01Z",
-    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n## جديد\n\n- تبويب «الأسئلة»: أسئلة الطلاب من الدروس، مع الإجابة ونشر السؤال وجوابه لطلاب الكورس دون اسم السائل.\n- زر «ولي الأمر» في صفحة الطالب: تقرير PDF عن تقدّمه ونتائجه وشهاداته.\n- رمز QR على كل شهادة يُتحقق منه في بوابة توثيق الشهادات.\n\n\u003c!-- source-commit: 1fada7f60fae3eabdaf2f919120d893b6a47cdd0-dirty --\u003e\n"
+    "builtAt":  "2026-12-07T11:05:25Z",
+    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n## الجديد\n- إعدادات المعهد للمالك (الترخيص والتواصل والنسخ وتثبيت تطبيق الطالب والبرنامج)، وأقسام المطوّر وحده.\n- قائمة أيقونة البرنامج بعمودين عند كثرة الأوامر.\n- ميزات الترخيص القابلة للإيقاف من لوحة المطوّر، وأسئلة الطلاب وتحسينات التشغيل والواجهة.\n\n## ملاحظات مهمة\n- تحديث إجباري: ثبّته الآن لمتابعة استعمال البرنامج.\n\n\u003c!-- source-commit: e31e6d28f36a4ef7b1d9d0b5b945ac810ea750a9 --\u003e\n"
 }
