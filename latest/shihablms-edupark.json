@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.57",
-    "version":  "0.4.57",
-    "versionCode":  457068,
+    "tag":  "shihablms-edupark-0.4.62",
+    "version":  "0.4.62",
+    "versionCode":  462073,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-edupark-0.4.57.apk",
-                "size":  5736154,
-                "sha256":  "8f73aba24332c9df126d3de4ab4e75c7165db0fedec5b34ab29b0542c591834b",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.57/ShihabLms-edupark-0.4.57.apk"
+                "name":  "ShihabLms-edupark-0.4.62.apk",
+                "size":  5740470,
+                "sha256":  "cbee6d5e064277ae32fc7d8d8de7f9630ec15fa26dcae4672c738a5dde19ab81",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.62/ShihabLms-edupark-0.4.62.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-12-07T19:09:32Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nبطاقة الدعم أوضح: لوح الكتابة بدرجة نصوع أعلى، مع خلفيات الستوري من التطبيق والسحابة.\n\u003c!-- en --\u003e\nClearer support-card story pane (brighter Acrylic), with in-app and cloud story backgrounds.\n\n\u003c!-- source-commit: e891cdfb459f2f7879cf86f757579706724cbc37-dirty --\u003e\n"
+    "builtAt":  "2026-12-07T19:50:01Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nإصلاح تنزيل خلفيات قصة الدعم: التحميل من R2 أولاً ثم وسيط الخادم احتياطاً، ليعمل بلا VPN.\n\n\u003c!-- source-commit: 323daaad526ac94ff7a8d9b49048c658b9584e2e-dirty --\u003e\n"
 }
