@@ -1,18 +1,1 @@
-{
-    "format":  1,
-    "instituteId":  "elmam",
-    "applicationId":  "com.shihabapp.shihablms.elmam",
-    "tag":  "shihablms-elmam-0.4.62",
-    "version":  "0.4.62",
-    "versionCode":  462073,
-    "minSdk":  26,
-    "apk":  {
-                "name":  "ShihabLms-elmam-0.4.62.apk",
-                "size":  5893633,
-                "sha256":  "0835160ade4e268ef60294bb498b8fc7903c7d5d082a4b22febeeadcec9831d2",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-elmam-0.4.62/ShihabLms-elmam-0.4.62.apk"
-            },
-    "signingCertSha256":  "2421e492dcc6b6058a32aca9932d89254fa4ea00cb12e1a142aedf18684c8aaf",
-    "builtAt":  "2026-12-07T19:55:19Z",
-    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\n"
-}
+{"assets":[{"browser_download_url":"https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-pc-elmam-0.1.30/SHA256SUMS.txt","digest":"sha256:11cadd4254cbe1360ca90d6c77220ba44d0a03e4e8f19dd797eed37c547bbd79","name":"SHA256SUMS.txt","size":102},{"browser_download_url":"https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-pc-elmam-0.1.30/ShihabLms-PC-elmam-Setup-0.1.30.exe","digest":"sha256:8c9a7afde7cb481676a4a367a209985d74ecccd8f907e2e47a3a1a8b782597a6","name":"ShihabLms-PC-elmam-Setup-0.1.30.exe","size":57233387},{"browser_download_url":"https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-pc-elmam-0.1.30/ShihabLms-PC-elmam-Setup-0.1.30.exe.sig","digest":"sha256:7c7917d931eb772fa38947ff5b1a767d8f078586d6fcf0f7d56e1c8a5ee2aadb","name":"ShihabLms-PC-elmam-Setup-0.1.30.exe.sig","size":89}],"body":"<!-- update\nmandatory: true\n-->\n<!-- ar -->\n","draft":false,"html_url":"https://github.com/asaadassi/shihab-courses-releases/releases/tag/shihablms-pc-elmam-0.1.30","name":"shihablms-pc-elmam 0.1.30","prerelease":false,"published_at":"2026-12-07T19:59:48Z","tag_name":"shihablms-pc-elmam-0.1.30"}
