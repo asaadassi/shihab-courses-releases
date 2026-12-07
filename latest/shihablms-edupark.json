@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.53",
-    "version":  "0.4.53",
-    "versionCode":  453064,
+    "tag":  "shihablms-edupark-0.4.55",
+    "version":  "0.4.55",
+    "versionCode":  455066,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-edupark-0.4.53.apk",
-                "size":  3016062,
-                "sha256":  "28ac2bcfd1c40e2d5ac0d6e25295e1845da241719cb6c9733e2f5b67dd7473fd",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.53/ShihabLms-edupark-0.4.53.apk"
+                "name":  "ShihabLms-edupark-0.4.55.apk",
+                "size":  5736210,
+                "sha256":  "2612cf73d9f724701eecaea710f028b80830faadaa6f825ef23880640b196a5a",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.55/ShihabLms-edupark-0.4.55.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-12-07T15:16:25Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\n\n\u003c!-- en --\u003e"
+    "builtAt":  "2026-12-07T18:35:01Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nخلفيات بطاقة الدعم: عشرون مضمّنة، وتنزيل المزيد من السحابة مع تصفية ومسح من الإعدادات.\n\u003c!-- en --\u003e\nSupport-card story backgrounds: twenty bundled, with optional cloud download, filters and removal in Settings.\n\n\u003c!-- source-commit: e891cdfb459f2f7879cf86f757579706724cbc37-dirty --\u003e\n"
 }
