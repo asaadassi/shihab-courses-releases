@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.63",
-    "version":  "0.4.63",
-    "versionCode":  463074,
+    "tag":  "shihablms-edupark-0.4.64",
+    "version":  "0.4.64",
+    "versionCode":  464075,
     "minSdk":  26,
     "apk":  {
-                "name":  "ShihabLms-edupark-0.4.63.apk",
-                "size":  5741178,
-                "sha256":  "14a2f2e7ee802ca31f06624cb5d91326ce936bc48da1be66adc6f4557520c66a",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.63/ShihabLms-edupark-0.4.63.apk"
+                "name":  "ShihabLms-edupark-0.4.64.apk",
+                "size":  5741174,
+                "sha256":  "edaa6bbbed73806bb57991ceb8d45cb95b8a029a2123a9fcf904bb00496518ae",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.64/ShihabLms-edupark-0.4.64.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-12-09T12:01:19Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nمواضيع متداخلة داخل الكورس: طيّ وفتح الشجرة، والدروس تحت الأوراق فقط، مع التنقّل السابق/التالي بترتيب العمق أولاً.\n\n\u003c!-- source-commit: feacfd96c1b8dc984893d7b19981b649c48cddda-dirty --\u003e\n"
+    "builtAt":  "2026-12-11T14:46:26Z",
+    "notes":  "\u003c!-- update\nmandatory: true\n--\u003e\n\u003c!-- ar --\u003e\nمواضيع متداخلة داخل الكورس: طيّ وفتح الشجرة، والدروس تحت الأوراق فقط، مع التنقّل السابق/التالي بترتيب العمق أولاً.\nهذا التحديث لازم لفتح الكورسات التي رتّبها المعهد بمواضيع داخل مواضيع.\n\n\u003c!-- source-commit: bd3c7c599d81fac29d194d7bda47e25523dd96ca-dirty --\u003e\n"
 }
