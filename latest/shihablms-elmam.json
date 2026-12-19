@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "elmam",
     "applicationId":  "com.shihabapp.shihablms.elmam",
-    "tag":  "shihablms-elmam-0.4.66",
-    "version":  "0.4.66",
-    "versionCode":  466077,
+    "tag":  "shihablms-elmam-0.4.67",
+    "version":  "0.4.67",
+    "versionCode":  467078,
     "minSdk":  26,
     "apk":  {
-                "name":  "elmam-0.4.66.apk",
-                "size":  5931345,
-                "sha256":  "60e90cd688fd7539b34afbe1971bcead53d880b31d2422442c3dfc6cde6594c3",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-elmam-0.4.66/elmam-0.4.66.apk"
+                "name":  "elmam-0.4.67.apk",
+                "size":  5926481,
+                "sha256":  "5006dc05ba604df97b02932a4254a65958555159a2a6bb963d387cc6e2e275d6",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-elmam-0.4.67/elmam-0.4.67.apk"
             },
     "signingCertSha256":  "2421e492dcc6b6058a32aca9932d89254fa4ea00cb12e1a142aedf18684c8aaf",
-    "builtAt":  "2026-12-19T02:54:37Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nشهادة بالإنجليزية: أسماء إنجليزية اختيارية للطالب والكورس والمدرّب، واختيار لغة الإصدار. تصغير الشعار في أيقونة التطبيق بنسبة 20%.\n\n\u003c!-- en --\u003e\nEnglish certificates: optional English names for the student, the course and the teacher, and a language choice at issue. The logo in the app icon is 20% smaller.\n\n\u003c!-- source-commit: be89b8651415e503f711bed02d948695b948aebd-dirty --\u003e\n"
+    "builtAt":  "2026-12-19T09:10:51Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nأيقونة التطبيق: العلامة على خلفية كحلية بهوية إلمام، مع الإبقاء على تصغير الشعار بنسبة 20%.\n\n\u003c!-- en --\u003e\nApp icon: the mark sits on Elmam navy again, and the logo stays 20% smaller.\n\n\u003c!-- source-commit: be89b8651415e503f711bed02d948695b948aebd-dirty --\u003e\n"
 }
