@@ -2,17 +2,17 @@
     "format":  1,
     "instituteId":  "edupark",
     "applicationId":  "com.Perfect.center.edu.park",
-    "tag":  "shihablms-edupark-0.4.65",
-    "version":  "0.4.65",
-    "versionCode":  465076,
+    "tag":  "shihablms-edupark-0.4.68",
+    "version":  "0.4.68",
+    "versionCode":  468079,
     "minSdk":  26,
     "apk":  {
-                "name":  "edupark-0.4.65.apk",
-                "size":  5750066,
-                "sha256":  "847359b6049a15a675e1fe0652c0d46a397bbb9e707dd8bd8c0becb60a5e0a52",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.65/edupark-0.4.65.apk"
+                "name":  "edupark-0.4.68.apk",
+                "size":  5780070,
+                "sha256":  "592e204c9de65dcbda4c7e5a329053208e6192a0b000efd7e76b12a5786806c5",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-edupark-0.4.68/edupark-0.4.68.apk"
             },
     "signingCertSha256":  "36706ead52f579defd7295009e6c69128e268403c3f482aa4bcbfcf7f6c703de",
-    "builtAt":  "2026-12-15T00:55:02Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\n\n\u003c!-- source-commit: a083325e148d72b3d8e2bfdd051633713ef69a88 --\u003e\n"
+    "builtAt":  "2026-12-20T09:05:40Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nتحسينات في صفحة الملف الشخصي، وتحسينات عامة.\n\n\u003c!-- source-commit: de498266558c355faf8b63af8e3f52a67f360ce3-dirty --\u003e\n"
 }
