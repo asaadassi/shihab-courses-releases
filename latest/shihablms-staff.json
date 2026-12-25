@@ -1,17 +1,17 @@
 {
     "format":  1,
     "applicationId":  "com.shihabapp.shihablms.staff",
-    "tag":  "shihablms-staff-0.1.39",
-    "version":  "0.1.39",
-    "versionCode":  139040,
+    "tag":  "shihablms-staff-0.1.40",
+    "version":  "0.1.40",
+    "versionCode":  140041,
     "minSdk":  26,
     "apk":  {
-                "name":  "staff-0.1.39.apk",
-                "size":  2407975,
-                "sha256":  "90e3ca471cafc7d37ef314733e5cbf2687f8b43b514b95d79969497e26ec5c4b",
-                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-staff-0.1.39/staff-0.1.39.apk"
+                "name":  "staff-0.1.40.apk",
+                "size":  2506683,
+                "sha256":  "5485637f729978712fb2ec742c120c6cccb2584d322567a4ac5f08c723f3c888",
+                "url":  "https://github.com/asaadassi/shihab-courses-releases/releases/download/shihablms-staff-0.1.40/staff-0.1.40.apk"
             },
     "signingCertSha256":  "d5c256eb49ead5b28abe8da52475d56dd3a910f38077342b9ab2505d57906b5e",
-    "builtAt":  "2026-12-20T09:03:54Z",
-    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\nتختفي صفحات وأزرار متجر النقاط وتفعيل القاعة حين لا تكون الميزة مفعّلة للمعهد، ومعها خانة صلاحية النقاط في نافذة الموظف. وتحسينات عامة.\n\n\u003c!-- source-commit: de498266558c355faf8b63af8e3f52a67f360ce3-dirty --\u003e\n"
+    "builtAt":  "2026-12-25T19:04:55Z",
+    "notes":  "\u003c!-- update\nmandatory: false\n--\u003e\n\u003c!-- ar --\u003e\n\n\u003c!-- source-commit: 36cc8246bb6fdde58ce71df08b266cec9aa2a3a1 --\u003e\n"
 }
